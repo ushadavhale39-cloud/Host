@@ -1,5 +1,3 @@
-#CREDIT - @DG_DRIFT 
-#MAIN CHANNEL - @DGDRIFT #
 import os
 import sys
 import time
@@ -13,7 +11,7 @@ import telebot
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton, ReplyKeyboardMarkup, KeyboardButton
 
 # ================= BOT CONFIG =================
-BOT_TOKEN = "8875609943:AAFLaZvlH8lPfJesmDx4ucVtAFnmoVbhDco"          # <-- Replace with your bot token
+BOT_TOKEN = "9126487861:AAG9_pqJFDmapKnu01eX3so0-PW8zMmqsSs"          # <-- Replace with your bot token
 OWNER_ID = 8259869459                 # <-- Replace with your Telegram user ID
 
 STORAGE_DIR = "user_files"
